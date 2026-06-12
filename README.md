@@ -1,63 +1,219 @@
+# Secure Online Banking Portal (SOBP)
 
-# finance-banking-system
+A full-stack banking application developed using Angular and Spring Boot Microservices architecture. The platform enables users to securely manage accounts, perform transactions, add beneficiaries, and monitor financial activities through an intuitive web interface.
 
-# BankingPortal
+## Project Overview
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.1.5.
+Secure Online Banking Portal (SOBP) is a banking management system designed to simulate core online banking operations. The application follows a microservices architecture using Spring Boot and Spring Cloud, with Angular powering the frontend.
 
-## Development server
+The system provides secure authentication, account management, beneficiary management, transaction tracking, and profile management functionalities.
 
-To start a local development server, run:
+---
+
+## Features
+
+### Authentication & Security
+
+* User Registration
+* User Login
+* JWT-Based Authentication
+* Password Recovery Support
+* Secure Session Management
+
+### Account Management
+
+* Create New Bank Accounts
+* View Account Details
+* Monitor Account Balance
+* Account Overview Dashboard
+
+### Transaction Management
+
+* Fund Transfers
+* Transaction History Tracking
+* Deposit and Withdrawal Records
+* Transaction Status Monitoring
+
+### Beneficiary Management
+
+* Add Beneficiaries
+* Manage Beneficiary Information
+* Secure Fund Transfer Support
+
+### User Profile
+
+* Profile Management
+* Nominee Information
+* Contact Details Management
+
+---
+
+## Technology Stack
+
+### Frontend
+
+* Angular
+* TypeScript
+* HTML5
+* CSS3
+
+### Backend
+
+* Spring Boot
+* Spring Security
+* Spring Cloud Gateway
+* Eureka Service Discovery
+* REST APIs
+
+### Database
+
+* MySQL
+
+### Tools & Technologies
+
+* Git
+* GitHub
+* IntelliJ IDEA
+* VS Code
+* MySQL Workbench
+
+---
+
+## Microservices Architecture
+
+The backend is implemented using a microservices architecture consisting of:
+
+* Eureka Service Registry
+* API Gateway
+* User Service
+* Account Service
+* Beneficiary Service
+* Transaction Service
+
+---
+
+## Project Structure
+
+```text
+backend/
+├── api-gateway
+├── eurekaService
+├── userService
+├── accountService
+├── beneficiaryService
+└── transactionService
+
+frontend/
+```
+
+---
+
+## Screenshots
+
+### Login Page
+
+![Login](screenshots/login.png)
+
+### Registration Page
+
+![Registration](screenshots/register.png)
+
+### Dashboard
+
+![Dashboard](screenshots/dashboard.png)
+
+### Accounts
+
+![Accounts](screenshots/accounts.png)
+
+### Profile
+
+![Profile](screenshots/profile.png)
+
+### Transactions
+
+![Transactions](screenshots/transactions.png)
+
+---
+
+## Team Contributions
+
+### Chandni Sahu
+
+* Frontend Development using Angular
+* UI Design and Implementation
+* Angular Components and Routing
+* REST API Integration
+* Dashboard, Authentication, Profile and Account Management Screens
+
+### Aryan Jadon
+
+* Backend Development using Spring Boot
+* Microservices Architecture
+* Database Design and Integration
+* API Development and Service Communication
+
+---
+
+## Getting Started
+
+### Prerequisites
+
+* Java 17+
+* Node.js
+* Angular CLI
+* MySQL Server
+* Maven
+
+### Run Backend Services
+
+Start services in the following order:
+
+1. Eureka Service
+2. User Service
+3. Account Service
+4. Transaction Service
+5. Beneficiary Service
+6. API Gateway
+
+Eureka Dashboard:
+
+```text
+http://localhost:8761
+```
+
+### Run Frontend
 
 ```bash
+cd frontend
+npm install
 ng serve
 ```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+Application URL:
 
-## Code scaffolding
-
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
-
-```bash
-ng generate component component-name
+```text
+http://localhost:4200
 ```
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+---
 
-```bash
-ng generate --help
-```
+## Future Enhancements
 
-## Building
+* Bill Payment Services
+* SMS and Email Notifications
+* Admin Dashboard
+* Advanced Security Features
+* Loan Management Module
 
-To build the project run:
+---
 
-```bash
-ng build
-```
+## Project Status
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+Completed Full-Stack Banking Application developed as a team project using Angular, Spring Boot Microservices, and MySQL.
 
-## Running unit tests
+---
 
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
+## License
 
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
-
+This project is intended for educational and portfolio purposes.
